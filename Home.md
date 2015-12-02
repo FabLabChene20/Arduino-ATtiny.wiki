@@ -4,7 +4,7 @@
 Les microcontrôleurs de la gamme [Atmel tinyAVR](http://www.atmel.com/products/microcontrollers/avr/tinyavr.aspx) sont des composants programmables adaptés pour exécuter les instructions d'un sketch Arduino et remplacer sa carte.  
 Leur avantage est d'être petits, peu coûteux et relativement simple à utiliser !  
 Parfait donc si votre projet ne requiert que quelques entrées/sorties et que votre programme reste relativement léger.  
-La seule contrainte étant effectivement - comparé à une carte Arduino - une limitation dans le nombre de pins disponibles, ainsi qu'une mémoire flash/mémoire vive plus réduite.  
+La seule contrainte étant effectivement - comparé à une carte Arduino - une limitation dans le nombre de pins disponibles, ainsi qu'une mémoire flash/mémoire vive réduite.  
 
 Pour comparaison avec l'exemple d'un Arduino UNO:  
 
@@ -12,7 +12,7 @@ _Propriétés/Composants_  | Arduino UNO ([ATmega328P](http://www.atmel.com/devi
 ------------------------ | ----------- | -------- | -------- | -------- | --------
 **Nombre de pattes**     | 28          | 8        | 8        | 14       | 14      
 **I/O max**              | 26          | 6        | 6        | 12       | 12         
-**PWM Digital I/O**      | 6           | 3        | 3        | 3        | 3 
+**PWM**                  | 6           | 3        | 3        | 3        | 3 
 **CPU**                  | 8-bit AVR   | 8-bit AVR| 8-bit AVR| 8-bit AVR| 8-bit AVR
 **Fréquences de calcul** | 16 MHz (quartz interne) | 1 ou 8 MHz (oscillateur interne) / max 20 MHz (oscillateur externe) | 1 ou 8 MHz (oscillateur interne) / max  20 MHz (oscillateur externe) | 1 ou 8 MHz (oscillateur interne) / max  20 MHz (oscillateur externe) | 1 ou 8 MHz (oscillateur interne) / max  20 MHz (oscillateur externe)
 **Mémoire flash**        | 32kB        | 4kB      | 8kB      | 4kB      | 8kB     
