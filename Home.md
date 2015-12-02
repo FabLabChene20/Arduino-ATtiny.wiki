@@ -27,3 +27,7 @@ L'exemple utilise un [ATtiny85](http://www.atmel.com/devices/attiny85.aspx).
 * [Préparer son environnement](https://github.com/FabLabChene20/Arduino-ATtiny/wiki/Pr%C3%A9parer-son-environnement)
 * [Programmer le microcontrôleur](https://github.com/FabLabChene20/Arduino-ATtiny/wiki/Programmer-le-microcontr%C3%B4leur)
 * [+ Infos sur les derniers essais](https://github.com/FabLabChene20/Arduino-ATtiny/blob/master/infos.md)
+
+### Liens et références
+* ATtiny support for the Arduino software > https://github.com/damellis/attiny/ + https://code.google.com/p/arduino-tiny/
+* PWM Output > http://thegaragelab.com/pwm-output-on-the-attiny85/ + http://www.technoblogy.com/show?LE0
