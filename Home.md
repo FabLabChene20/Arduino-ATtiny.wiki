@@ -3,6 +3,7 @@
 
 Les microcontrôleurs de la gamme [Atmel tinyAVR](http://www.atmel.com/products/microcontrollers/avr/tinyavr.aspx) sont des composants programmables adaptés pour exécuter les instructions d'un sketch Arduino et remplacer sa carte.  
 Leur avantage est d'être petits, peu coûteux et relativement simple à utiliser !  
+
 Parfait donc si votre projet ne requiert que quelques entrées/sorties et que votre programme reste relativement léger.  
 La seule contrainte étant effectivement - comparé à une carte Arduino - une limitation dans le nombre de pins disponibles, ainsi qu'une mémoire flash/mémoire vive réduite.  
 
@@ -19,8 +20,11 @@ _Propriétés/Composants_  | Arduino UNO ([ATmega328P](http://www.atmel.com/devi
 **Taille SRAM**          | 2kB         | 0.25kB   | 0.5kB    | 0.25kB   | 0.5kB  
 **Taille EEPROM**        | 1kB         | 256b     | 512b     | 256b     | 512b                       
 
+
+Les ATtiny45/85 correspondent donc aux besoins de petits projets d'électronique embarquée, où la taille d'un circuit avec une board Arduino doit être minimisée (exemple avec notre [FabLamp](https://github.com/FabLabChene20/FabLamp/wiki)).
+
 Ce petit guide détaille les différentes étapes pour programmer ces microcontrôleurs à partir d'une platine [Arduino](https://www.arduino.cc/) et de son [IDE](https://www.arduino.cc/en/Main/Software).    
-L'exemple utilise un [ATtiny85](http://www.atmel.com/devices/attiny85.aspx).
+L'exemple décrit utilise un [ATtiny85](http://www.atmel.com/devices/attiny85.aspx).
 
 ### Sommaire
 * [Le matériel](https://github.com/FabLabChene20/Arduino-ATtiny/wiki/Le-mat%C3%A9riel)
