@@ -1,5 +1,5 @@
 ### [Arduino ATtiny](https://github.com/FabLabChene20/Arduino-ATtiny/wiki)
-* [Le matériel](https://github.com/FabLabChene20/Arduino-ATtiny/wiki/Le-mat%C3%A9riel)
+* [Le matériel et le montage de base](https://github.com/FabLabChene20/Arduino-ATtiny/wiki/Le-mat%C3%A9riel-et-le-montage-de-base)
 * [Préparer son environnement](https://github.com/FabLabChene20/Arduino-ATtiny/wiki/Pr%C3%A9parer-son-environnement)
 * [Programmer le microcontrôleur](https://github.com/FabLabChene20/Arduino-ATtiny/wiki/Programmer-le-microcontr%C3%B4leur)
 * [+ Infos sur les derniers essais](https://github.com/FabLabChene20/Arduino-ATtiny/blob/master/infos.md)
