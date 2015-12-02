@@ -5,7 +5,7 @@ Les microcontrôleurs de la gamme [Atmel tinyAVR](http://www.atmel.com/products/
 Leur avantage est d'être petits, peu coûteux et relativement simple à utiliser !  
 
 Parfait donc si votre projet ne requiert que quelques entrées/sorties et que votre programme reste relativement léger.  
-La seule contrainte étant effectivement - comparé à une carte Arduino - une limitation dans le nombre de pins disponibles, ainsi qu'une mémoire flash/mémoire vive réduite.  
+La seule contrainte étant effectivement - comparé à une carte Arduino - une limitation dans le nombre de pins disponibles, ainsi qu'une mémoire vive/morte réduite.  
 
 Pour comparaison avec l'exemple d'un Arduino UNO:  
 
