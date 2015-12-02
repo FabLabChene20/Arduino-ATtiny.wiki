@@ -11,6 +11,7 @@ Pour suivre les étapes de ce guide, vous devez avoir à votre disposition :
 ### Un 'Blink' pour l'ATtiny
 En amont, il convient toujours de prototyper son circuit électronique sur Arduino afin qu'il soit opérationnel.  
 Pour cet exemple, pas besoin de faire très compliqué... le fameux clignotement de LED dans l'exemple '[Blink](https://www.arduino.cc/en/Tutorial/Blink)' d'Arduino conviendra.  
+
 Côté circuit on a donc :  
 TODO fritzing  
 Et pour le programme :  
