@@ -8,7 +8,7 @@ La seule contrainte étant effectivement - comparé à une carte Arduino - une l
 
 Pour comparaison avec l'exemple d'un Arduino UNO:  
 
-_Propriétés/<\br>Composants_  | Arduino UNO ([ATmega328P](http://www.atmel.com/devices/ATTINY45.aspx)) | ATtiny45 | ATtiny85 | ATtiny44 | ATtiny84
+_Propriétés/Composants_  | Arduino UNO ([ATmega328P](http://www.atmel.com/devices/ATTINY45.aspx)) | [ATtiny45](http://www.atmel.com/devices/ATTINY45.aspx) | [ATtiny85](http://www.atmel.com/devices/ATTINY85.aspx) | [ATtiny44](http://www.atmel.com/devices/ATTINY44.aspx) | [ATtiny84](http://www.atmel.com/devices/ATTINY84.aspx)
 ------------------------ | ----------- | -------- | -------- | -------- | --------
 **Nombre de pattes**     | 28          | 8        | 8        | 14       | 14      
 **I/O max**              | 26          | 6        | 6        | 12       | 12         
