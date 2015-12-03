@@ -1,11 +1,11 @@
 ![AAT](https://github.com/FabLabChene20/fablabchene20.github.io/blob/master/images/Arduino-ATtiny/arduinoattiny.png "Arduino ATtiny")  
 **Programmer les microcontrôleurs de la gamme Atmel tinyAVR à partir d'Arduino**  
 
-Les microcontrôleurs de la gamme [Atmel tinyAVR](http://www.atmel.com/products/microcontrollers/avr/tinyavr.aspx) sont des composants programmables adaptés pour exécuter les instructions d'un sketch Arduino et remplacer sa carte.  
-Leur avantage est d'être petits, peu coûteux et relativement simple à utiliser !  
+Les microcontrôleurs de la gamme [Atmel tinyAVR](http://www.atmel.com/products/microcontrollers/avr/tinyavr.aspx) sont des composants programmables adaptés pour exécuter les instructions d'un sketch Arduino et se substituer à la carte de développement une fois celui-ci terminé.  
+Leur avantage est d'être petits, peu coûteux, relativement simple à utiliser et peu gourmands en énergie !  
 
 Parfait donc si votre projet ne requiert que quelques entrées/sorties et que votre programme reste relativement léger.  
-La seule contrainte étant effectivement - comparé à une carte Arduino - une limitation dans le nombre de pins disponibles, ainsi qu'une mémoire vive/morte réduite.  
+La seule contrainte étant effectivement - comparé à une carte Arduino - une limitation dans le nombre de pins disponibles, ainsi qu'une mémoire vive/morte réduite et l'absence du hardware permettant la liaison série.  
 
 Pour comparaison avec l'exemple d'un Arduino UNO:  
 
