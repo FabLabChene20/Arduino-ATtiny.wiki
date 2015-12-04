@@ -1,3 +1,9 @@
+Nous allons désormais utiliser une carte Arduino et son IDE afin d'envoyer nos instructions à l'ATtiny85.  
+En effet, il est nécessaire d'avoir un programmateur pour 
+Les cartes Arduino ont à cet effet un système de [programmation in-situ](https://fr.wikipedia.org/wiki/Programmation_in-situ) (_In-system programming_ (ISP) ou _In-Circuit Serial Programming_ (ICSP)).
+https://en.wikipedia.org/wiki/In-system_programming
+L'IDE Arduino, dans sa version original tel qu'il est livré sur la page de téléchargement officiel, ne prend cependant pas en compte notre type de microcontrôleurs.
+
 La démarche pour programmer l'ATtiny85 est la suivante : 
 - En amont, à partir d'un Arduino (Uno, Yún... ou autres modèles ferons parfaitement l'affaire), prototyper le circuit en suivant ce modèle et changer le programme à sa convenance.    
 _TODO schéma + lien ino_ 
